@@ -23,7 +23,7 @@
     "axios": "1.21.1",
     "d3": "7.9.2",
     "d3-geo": "3.1.2",
-    "d3-geo-projection": "4.0.0",
+    "d3-geo-projection": "4.0.1",
     "great-circle-cursor": "1.0.0",
     "pinia": "2.3.1",
     "pixi.js": "7.4.3",
