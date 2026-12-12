@@ -20,7 +20,7 @@
     "lint:report": "npm run lint -- --output-file eslint_report.json --format json"
   },
   "dependencies": {
-    "axios": "1.21.1",
+    "axios": "1.22.0",
     "d3": "7.9.2",
     "d3-geo": "3.1.2",
     "d3-geo-projection": "4.0.1",
@@ -30,7 +30,7 @@
     "primeflex": "3.3.1",
     "primeicons": "7.0.0",
     "primevue": "4.5.5",
-    "vue": "3.5.46",
+    "vue": "3.5.47",
     "vue-router": "4.6.5"
   },
   "devDependencies": {
@@ -39,7 +39,7 @@
     "@tsconfig/node20": "20.1.11",
     "@types/d3": "7.4.3",
     "@types/d3-geo": "3.1.1",
-    "@types/d3-selection": "3.0.13",
+    "@types/d3-selection": "3.0.14",
     "@types/jsdom": "21.1.7",
     "@types/node": "20.19.43",
     "@vitejs/plugin-vue": "5.2.4",
@@ -62,8 +62,8 @@
     "mochawesome-merge": "4.4.1",
     "mochawesome-report-generator": "6.3.2",
     "npm-run-all2": "6.2.6",
-    "prettier": "3.10.1",
-    "sass": "1.108.2",
+    "prettier": "3.10.2",
+    "sass": "1.109.0",
     "start-server-and-test": "2.1.5",
     "typescript": "5.9.3",
     "vite": "5.4.21",
