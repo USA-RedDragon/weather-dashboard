@@ -1,7 +1,4 @@
-/// <reference types="vite/client" />
-/// <reference path="./src/worker.d.ts" />
-/// <reference path="./src/services/radar.d.ts" />
-/// <reference path="./src/services/alerts.d.ts" />
+import 'vite/client';
 
 declare global {
     interface Window {

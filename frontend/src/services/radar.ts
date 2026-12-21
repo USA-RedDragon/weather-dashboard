@@ -1,5 +1,3 @@
-/// <reference path="./radar.d.ts" />
-
 import axios from 'axios';
 import { decode } from '@msgpack/msgpack';
 

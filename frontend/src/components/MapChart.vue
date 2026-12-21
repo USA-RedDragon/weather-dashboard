@@ -4,9 +4,6 @@
       <p>Radar Scan: <span v-if="!loading">{{currentTimestamp.toString()}}</span><span v-else>Loading...</span></p>
       <br />
       <p>Sweep Angle</p>
-      <!-- @vue-expect-error PrimeVue doesn't have the proper
-          type, only Nullable<string>, but passing a string
-          value breaks the component -->
       <InputNumber :disabled="loading" v-model.number="sweep" :max="7" :min="0" class="w-14rem"></InputNumber>
       <Slider @change="loading = true" :disabled="loading" v-model="sweep" :step="1" :max="7" class="w-14rem"></Slider>
       <br />
@@ -27,7 +24,6 @@
 </template>
 
 <script lang="ts">
-/// <reference path="../services/alerts.d.ts" />
 import { defineComponent } from 'vue';
 import axios from 'axios';
 import * as d3 from 'd3';

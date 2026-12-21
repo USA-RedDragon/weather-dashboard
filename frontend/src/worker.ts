@@ -1,4 +1,3 @@
-/// <reference path="./worker.d.ts" />
 import gcc from 'great-circle-cursor';
 
 onmessage = (e: MessageEvent) => {
